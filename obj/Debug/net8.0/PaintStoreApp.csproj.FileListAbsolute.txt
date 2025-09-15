@@ -1,0 +1,14 @@
+F:\F\编程随笔\week1\PaintStoreApp\bin\Debug\net8.0\PaintStoreApp.exe
+F:\F\编程随笔\week1\PaintStoreApp\bin\Debug\net8.0\PaintStoreApp.deps.json
+F:\F\编程随笔\week1\PaintStoreApp\bin\Debug\net8.0\PaintStoreApp.runtimeconfig.json
+F:\F\编程随笔\week1\PaintStoreApp\bin\Debug\net8.0\PaintStoreApp.dll
+F:\F\编程随笔\week1\PaintStoreApp\bin\Debug\net8.0\PaintStoreApp.pdb
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.AssemblyInfoInputs.cache
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.AssemblyInfo.cs
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.csproj.CoreCompileInputs.cache
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.dll
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\refint\PaintStoreApp.dll
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.pdb
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\PaintStoreApp.genruntimeconfig.cache
+F:\F\编程随笔\week1\PaintStoreApp\obj\Debug\net8.0\ref\PaintStoreApp.dll
